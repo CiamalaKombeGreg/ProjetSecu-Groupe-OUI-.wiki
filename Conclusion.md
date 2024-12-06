@@ -1,9 +1,10 @@
 ## Rôle de chacun
 
-- Dimitri Meeus: Windows Serveur et Switch
+- Dimitri Meeus: Windows Serveur et pfsense
 - Jérôme Verkyndt: Schéma réseaux et pfsense
 - Martin Charlier: pfsense 
-- Greg
+- Greg Ciamala Kombe: Windows Serveur
+- et Switch
 
 
 
