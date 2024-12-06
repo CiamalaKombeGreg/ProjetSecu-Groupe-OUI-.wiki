@@ -27,3 +27,9 @@ Le second est là pour empêché quiconque d'accéder au réseau interne depuis 
 De nombreuse règle ont été mise en place sur les fireall pour gérer les flux.
 
 le DNS interne est là pour que seul les personnes de la zone interne aient connaissance du serveur web interne.
+
+# Rajout Potentiel 
+
+- Redondance des Switchs
+- Mise en place d'un parfeu actif et passif pour prévoir les pannes (malheureusement pas assez de port disponible pour le faire)
+
