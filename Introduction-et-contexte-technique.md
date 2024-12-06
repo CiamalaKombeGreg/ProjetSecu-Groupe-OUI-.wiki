@@ -3,7 +3,7 @@
 * Zanmo Wilfried
 * Meeus Dimitri
 * Ciamala Kombe Greg
-* Jerome
+* Jerome Verkyndt
 
 # Problématique de notre projet :
 
